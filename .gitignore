@@ -1,0 +1,11 @@
+# Materiale di preparazione locale (non pubblicato)
+.reference_julia/
+.design/
+
+# Sistema/dev
+.DS_Store
+.claude
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
